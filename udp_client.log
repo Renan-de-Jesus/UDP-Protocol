@@ -1,0 +1,38 @@
+[2025-10-14 20:43:37] ENVIADO - Servidor: 127.0.0.1:5000, Tamanho: 10 bytes
+[2025-10-14 20:43:37] RECEBIDO - Servidor: 127.0.0.1:5000, Tamanho: 3 bytes
+[2025-10-14 20:45:49] ENVIADO - Servidor: 127.0.0.1:5000, Tamanho: 4 bytes
+[2025-10-14 20:46:43] ENVIADO - Servidor: 127.0.0.1:5000, Tamanho: 4 bytes
+[2025-10-14 20:58:54] ENVIADO - Servidor: 192.168.2.30:5000, Tamanho: 3 bytes
+[2025-10-14 21:00:22] ENVIADO - Servidor: 192.168.2.30:5000, Tamanho: 3 bytes
+[2025-10-14 21:00:33] ENVIADO - Servidor: 192.168.2.30:5000, Tamanho: 4 bytes
+[2025-10-14 21:01:47] ENVIADO - Servidor: 192.168.2.30:5000, Tamanho: 2 bytes
+[2025-10-14 21:01:56] ENVIADO - Servidor: 192.168.2.30:5000, Tamanho: 4 bytes
+[2025-10-14 21:03:11] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 3 bytes
+[2025-10-14 21:03:11] RECEBIDO - Servidor: 192.168.2.30:9876, Tamanho: 16 bytes
+[2025-10-14 21:07:08] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 4 bytes
+[2025-10-14 21:09:48] ENVIADO - Servidor: 192.168.1.17:9876, Tamanho: 10 bytes
+[2025-10-14 21:12:27] ENVIADO - Servidor: 192.168.1.17:9876, Tamanho: 4 bytes
+[2025-10-14 21:20:31] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 4 bytes, Conteúdo: PING
+[2025-10-14 21:20:31] RECEBIDO - Servidor: 127.0.0.1:9876, Tamanho: 4 bytes, Conteúdo: PONG
+[2025-10-14 21:20:47] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 9 bytes, Conteúdo: UPPER ola
+[2025-10-14 21:20:47] RECEBIDO - Servidor: 127.0.0.1:9876, Tamanho: 3 bytes, Conteúdo: OLA
+[2025-10-14 21:20:52] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 5 bytes, Conteúdo: /info
+[2025-10-14 21:20:52] RECEBIDO - Servidor: 127.0.0.1:9876, Tamanho: 36 bytes, Conteúdo: OK port=9876 rx=3 tx=2 time=21:20:22
+[2025-10-14 21:21:18] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 5 bytes, Conteúdo: salve
+[2025-10-14 21:21:18] RECEBIDO - Servidor: 127.0.0.1:9876, Tamanho: 3 bytes, Conteúdo: ACK
+[2025-10-14 21:21:46] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 4 bytes, Conteúdo: TIME
+[2025-10-14 21:21:46] RECEBIDO - Servidor: 127.0.0.1:9876, Tamanho: 19 bytes, Conteúdo: 2025-10-14T21:21:46
+[2025-10-14 21:23:48] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 206 bytes, Conteúdo: Sabe as vezes � foda ser curintiano, principalmente quando o timao perde. Eu odeio quando ele perde. Da vontade de tirar a minha vida. Mas, ainda n�o tirei pois o meu timao nao perder. EH CURINTIA POURA
+[2025-10-14 21:23:48] RECEBIDO - Servidor: 127.0.0.1:9876, Tamanho: 3 bytes, Conteúdo: ACK
+[2025-10-14 21:23:51] ENVIADO - Servidor: 127.0.0.1:9876, Tamanho: 4 bytes, Conteúdo: quit
+[2025-10-14 21:24:08] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 207 bytes, Conteúdo:  Sabe as vezes � foda ser curintiano, principalmente quando o timao perde. Eu odeio quando ele perde. Da vontade de tirar a minha vida. Mas, ainda n�o tirei pois o meu timao nao perder. EH CURINTIA POURA
+[2025-10-14 21:24:08] RECEBIDO - Servidor: 192.168.2.30:9876, Tamanho: 16 bytes, Conteúdo: Received Message
+[2025-10-14 21:30:59] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 4 bytes, Conteúdo: quit
+[2025-10-14 21:35:01] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 18 bytes, Conteúdo: tesntado � teste
+[2025-10-14 21:35:01] RECEBIDO - Servidor: 192.168.2.30:9876, Tamanho: 16 bytes, Conteúdo: Received Message
+[2025-10-14 21:37:52] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 42 bytes, Conteúdo: Testando � com assento e ^ vamo gr�mio
+[2025-10-14 21:37:52] RECEBIDO - Servidor: 192.168.2.30:9876, Tamanho: 16 bytes, Conteúdo: Received Message
+[2025-10-14 21:39:29] ENVIADO - Servidor: 192.160.2.30:9876, Tamanho: 19 bytes, Conteúdo: Assento � � �
+[2025-10-14 21:39:37] ENVIADO - Servidor: 192.160.2.30:9876, Tamanho: 19 bytes, Conteúdo: Assento � � �
+[2025-10-14 21:39:59] ENVIADO - Servidor: 192.168.2.30:9876, Tamanho: 19 bytes, Conteúdo: Assento � � �
+[2025-10-14 21:39:59] RECEBIDO - Servidor: 192.168.2.30:9876, Tamanho: 16 bytes, Conteúdo: Received Message
